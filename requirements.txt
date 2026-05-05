@@ -1,0 +1,23 @@
+# HTTP & API
+requests
+
+# Image processing
+Pillow
+opencv-python-headless
+
+# Deep learning (CPU)
+torch
+torchvision
+
+# PDF / Report generation
+fpdf2
+
+# Utilities
+python-dotenv
+tqdm
+
+# Testing
+pytest
+pytest-mock
+
+streamlit
